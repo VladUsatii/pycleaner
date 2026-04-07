@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pycleaner"
+version = "0.4.0"
+description = "Deterministic Python cleanup analyzer with proof-carrying patch review and terminal-native apply flows."
+requires-python = ">=3.11"
+dependencies = [
+  "rich>=13.7",
+  "libcst>=1.3.1",
+]
+
+[project.scripts]
+pycleaner = "pycleaner.cli:main"
+
+[tool.setuptools]
+packages = ["pycleaner"]
